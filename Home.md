@@ -7,5 +7,7 @@ Jenkins.NET currently supports .NET 4.5, Silverlight 4 and higher, Windows Phone
 Please feel free to download and use the library in Jenkins applications, and contribute by submitting issues and discussion to help me enhance Jenkins.NET.
 
 [User Guide](User-Guide)
+
 [Building](Building)
+
 [FAQ](FAQ)
