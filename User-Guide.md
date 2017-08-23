@@ -12,7 +12,7 @@ Jenkins.NET maybe be obtained for use in your project in one of three ways:
 
 * Download the latest release from GitHub:
 
-    `[https://github.com/alitheg/jenkinsdotnet/releases](https://github.com/alitheg/jenkinsdotnet/releases)`
+[https://github.com/alitheg/jenkinsdotnet/releases](https://github.com/alitheg/jenkinsdotnet/releases)
 
 ## Usage
 
